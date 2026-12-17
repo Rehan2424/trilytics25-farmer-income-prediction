@@ -1,0 +1,17 @@
+# Competition data is proprietary (L&T Finance): never commit it
+data/*
+!data/README.md
+*.csv
+*.xlsx
+*.parquet
+
+# Figures written by the notebook when run
+notebooks/*.svg
+notebooks/*.png
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
